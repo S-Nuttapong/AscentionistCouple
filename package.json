@@ -7,8 +7,8 @@
     "type-check": "tsc"
   },
   "dependencies": {
-    "@stitches/react": "^1.2.1",
-    "next": "latest",
+    "@stitches/react": "^1.2.8",
+    "next": "^12.3.7",
     "react": "^17.0.2",
     "react-dom": "^17.0.2"
   },
@@ -24,6 +24,6 @@
     "eslint-plugin-jsx-a11y": "^6.4.1",
     "eslint-plugin-react": "^7.26.0",
     "eslint-plugin-react-hooks": "^4.2.0",
-    "typescript": "4.0"
+    "typescript": "^4.9.5"
   }
 }

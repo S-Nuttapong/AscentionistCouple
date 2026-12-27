@@ -1,4 +1,4 @@
-import { React } from "react";
+import React from "react";
 import { styled } from "@stitches/react";
 
 export const Cluster = styled("div", {
